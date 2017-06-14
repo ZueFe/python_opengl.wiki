@@ -8,4 +8,4 @@ The easiest way to install PyOpenGL and PyGame is using command line and pip com
 
     pip install PyOpenGL PyOpenGL_accelerate pygame
 
-Additional ways to download and install[PyOpenGL](http://pyopengl.sourceforge.net/) and [PyGame](https://www.pygame.org/news) libraries are shown on respective pages.
+Additional ways to download and install [PyOpenGL](http://pyopengl.sourceforge.net/) and [PyGame](https://www.pygame.org/news) libraries are shown on respective pages. Depending on the project, you will either require newer version of OpenGL (v4), or the older version will be sufficient (v2). Note that same older graphics carts can't handle newer version of OpenGL. If your code is not running properly and no error was thrown, make sure your graphics card support given version of the OpenGL. By installing latest PyOpenGL library, you will be able to work in all available version of OpenGL
