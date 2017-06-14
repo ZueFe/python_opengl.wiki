@@ -8,4 +8,5 @@ This wiki provides information needed to run the code in the repository. It also
 
 Here you can find links to important wiki pages:
 
-[[Libraries Installation|Libraries-Installation]]
+* [[Libraries Installation|Libraries-Installation]]
+* [[Contributions|Contributions]]
