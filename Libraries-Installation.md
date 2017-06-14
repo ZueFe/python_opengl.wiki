@@ -1,5 +1,3 @@
-# Libraries Installation
-
 In order to be able to run the codes in the repository, you need to have [PyOpenGL](http://pyopengl.sourceforge.net/) and [PyGame](https://www.pygame.org/news) libraries installed. Some of the scripts require additional libraries. The list of requirements is given for each script directory.
 
 [PyOpenGL and PyGame](#installing-pyopengl-and-pygame)
